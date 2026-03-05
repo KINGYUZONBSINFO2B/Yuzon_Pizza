@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Get Pizza</title>
-    <link rel="stylesheet" href="../dist/output.css" />
+    <link rel="stylesheet" href="./output.css" />
     <link rel="icon" href="../favicon.ico" />
     <script src="../js/theme-init.js"></script>
     <link
@@ -55,17 +55,19 @@
           about our store. Online transactions are coming soon.
         </h6>
       </div>
+
       <div class="bg-secondary">
         <!-- wrapper -->
         <div class="lg:flex lg:flex-row-reverse container">
           <img src="../IMG/banner-home.png" alt="" />
-
-          <div class="px-2 py-4 pt-30">
-            <h1 class="mb-5 mt-2">
-              <span class="font-extrabold">HUNGRY?</span> YOU'RE IN THE RIGHT
-              PLACE
-            </h1>
-            <a href="" class="btn btn--primary">VIEW OUR MENU</a>
+          <div class="flex items-center">
+            <div class="px-2">
+              <h1 class="mb-5 mt-2">
+                <span class="font-extrabold">HUNGRY?</span> YOU'RE IN THE RIGHT
+                PLACE
+              </h1>
+              <a href="" class="btn btn--primary mb-4">VIEW OUR MENU</a>
+            </div>
           </div>
         </div>
       </div>
@@ -134,7 +136,7 @@
           >
             <div class="pizza">
               <div class="flex justify-center">
-                <img class="py-2 w-40" src="../IMG/prosciutto.png" alt="" />
+                <img class="py-2 w-40 ml-35" src="../IMG/prosciutto.png" alt="" />
               </div>
               <h4 class="text-white">PROSCIUTTO PIZZA</h4>
               <h5 class="text-white">$25.00</h5>
@@ -175,11 +177,17 @@
           <div class="lg:grid lg:">
             <img class="hidden lg:flex" src="../IMG/chef.png" alt="" />
           </div>
-          <div class="text-white text-center relative lg:pt-45">
-            <h2 class="py-2 uppercase">let's connect</h2>
-            <h5 class="py-2 mb-2">and get a 10% off bill offers and invites</h5>
+          <div class="text-center relative lg:pt-45">
+            <h2 class="text-white py-2 uppercase">let's connect</h2>
+            <h5 class="text-white py-2 mb-2">
+              and get a 10% off bill offers and invites
+            </h5>
             <div>
-              <input class="bg-white rounded-lg h-15 w-md" type="email" />
+              <input
+                class="text-black bg-white rounded-lg h-15 w-md"
+                type="email"
+                placeholder="Enter your email"
+              />
               <a class="absolute btn btn--secondary right-4.5 mt-2" href=""
                 >SUBSCRIBE</a
               >
