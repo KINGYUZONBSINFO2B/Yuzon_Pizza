@@ -4,40 +4,12 @@ const menu = {
   pizza: [
     { name: "PROSCIUTTO PIZZA", price: "$25.00", img: "../IMG/prosciutto.png" },
     { name: "PROSCIUTTO PIZZA", price: "$25.00", img: "../IMG/prosciutto.png" },
-    { name: "PROSCIUTTO PIZZA", price: "$25.00", img: "../IMG/prosciutto.png" },
-    { name: "PROSCIUTTO PIZZA", price: "$25.00", img: "../IMG/prosciutto.png" },
-    { name: "PROSCIUTTO PIZZA", price: "$25.00", img: "../IMG/prosciutto.png" },
-    { name: "PROSCIUTTO PIZZA", price: "$25.00", img: "../IMG/prosciutto.png" },
   ],
   burger: [
-    { name: "CHEESE BURGER", price: "$15.00", img: "../IMG/CHEESE BURGER.png" },
-    { name: "CHEESE BURGER", price: "$15.00", img: "../IMG/CHEESE BURGER.png" },
-    { name: "CHEESE BURGER", price: "$18.00", img: "../IMG/CHEESE BURGER.png" },
-    { name: "CHEESE BURGER", price: "$15.00", img: "../IMG/CHEESE BURGER.png" },
     { name: "CHEESE BURGER", price: "$15.00", img: "../IMG/CHEESE BURGER.png" },
     { name: "CHEESE BURGER", price: "$18.00", img: "../IMG/CHEESE BURGER.png" },
   ],
   chicken: [
-    {
-      name: "CHICKEN FILLET",
-      price: "$15.00",
-      img: "../IMG/CHICKEN WITH BREAD.png",
-    },
-    {
-      name: "CHICKEN FILLET",
-      price: "$15.00",
-      img: "../IMG/CHICKEN WITH BREAD.png",
-    },
-    {
-      name: "CHICKEN FILLET",
-      price: "$18.00",
-      img: "../IMG/CHICKEN WITH BREAD.png",
-    },
-    {
-      name: "CHICKEN FILLET",
-      price: "$15.00",
-      img: "../IMG/CHICKEN WITH BREAD.png",
-    },
     {
       name: "CHICKEN FILLET",
       price: "$15.00",
@@ -51,17 +23,9 @@ const menu = {
   ],
   drinks: [
     { name: "ORANGE JUICE", price: "$15.00", img: "../IMG/ORANGE DRINK.png" },
-    { name: "ORANGE JUICE", price: "$15.00", img: "../IMG/ORANGE DRINK.png" },
-    { name: "ORANGE JUICE", price: "$18.00", img: "../IMG/ORANGE DRINK.png" },
-    { name: "ORANGE JUICE", price: "$15.00", img: "../IMG/ORANGE DRINK.png" },
-    { name: "ORANGE JUICE", price: "$15.00", img: "../IMG/ORANGE DRINK.png" },
     { name: "ORANGE JUICE", price: "$18.00", img: "../IMG/ORANGE DRINK.png" },
   ],
   cake: [
-    { name: "MUFFIN", price: "$15.00", img: "../IMG/MUFFIN-CAKE.png" },
-    { name: "MUFFIN", price: "$15.00", img: "../IMG/MUFFIN-CAKE.png" },
-    { name: "MUFFIN", price: "$18.00", img: "../IMG/MUFFIN-CAKE.png" },
-    { name: "MUFFIN", price: "$15.00", img: "../IMG/MUFFIN-CAKE.png" },
     { name: "MUFFIN", price: "$15.00", img: "../IMG/MUFFIN-CAKE.png" },
     { name: "MUFFIN", price: "$18.00", img: "../IMG/MUFFIN-CAKE.png" },
   ],
